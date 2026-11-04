@@ -99,6 +99,28 @@ Per le grafiche questo punto ha la precedenza sull'ultima indicazione del punto
 1a (scegliere una posa che lasci vedere il logo): la posa resta quella consueta
 del punto 4, e se il capo sopra copre la grafica, la grafica resta coperta.
 
+### 1c. Borse e pantaloni: la struttura conta quanto il logo
+
+Su borse e pantaloni il difetto più frequente non è il logo ma la **struttura**:
+il modello sostituisce il capo con una versione "tipica" della categoria.
+
+- **Borse.** Si riproducono tutte le scritte, comprese quelle secondarie e piccole
+  (se sotto il marchio c'è scritto *Paris*, nell'immagine c'è scritto *Paris*),
+  il tipo di trama e di cucitura, le linguette o i rinforzi dove i manici si
+  attaccano alla borsa e le loro cuciture (a X, a rombo, lisce), i bordi
+  (frange, rifiniture), gli anelli e i moschettoni della tracolla, il numero e la
+  forma dei manici. La tracolla, se c'è nelle foto, c'è nell'immagine.
+  *(Difetto osservato: una borsa Gaelle Paris in tela rosa comparsa senza la
+  scritta "Paris" sotto il marchio e con le linguette dei manici lisce invece che
+  cucite a X.)*
+- **Pantaloni.** Il tessuto e il taglio sono quelli delle foto: un pantalone liscio
+  in nylon non diventa un cargo in cotone, una tasca a patta piccola non diventa
+  una tasca a soffietto sulla coscia, una gamba dritta non diventa una gamba
+  affusolata. Numero, posizione e dimensione delle tasche restano quelli della
+  foto.
+  *(Difetto osservato: un pantalone cargo nero in nylon liscio, con piccole
+  tasche a patta, reso come un cargo in cotone con grandi tasche a soffietto.)*
+
 ## 2. Età del modello, in funzione della formalità
 
 Ogni outfit ha un punteggio di formalità da 1 (molto casual) a 5 (molto formale).
