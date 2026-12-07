@@ -407,43 +407,6 @@
     ]
   },
   {
-    "id_match": "03a4141d0427",
-    "img_match": "nuvolari_db/outfit_images/03a4141d0427.webp",
-    "nome_match": "FELPA UOMO COLMAR ORIGINALS NERO (6125 3YV) + PANTALACCIO UOMO NUVOLARI LIAM NERO + SNEAKERS UOMO EXTR4 U&KN GTX 02 NERO + TRACKTOP U2212 NERO/FUCSIA + CALZE RAYZ BIANCO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO COLMAR ORIGINALS NERO (6125 3YV)",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/felpa-6125-3yv-nero-99/2000003439461_1.webp",
-        "url_capo": "https://www.nuvolari.biz/felpa-6125-3yv-nero-99.html"
-      },
-      {
-        "nome": "PANTALACCIO UOMO NUVOLARI LIAM NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-nuvolari-nero3/2000002580010_5.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-nuvolari-nero3.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO EXTR4 U&KN GTX 02 NERO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/scarpe/sneakers/sneakers-u-kn-gtx-02-2201544-nero-nero/202622201544_1_ffe3.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-u-kn-gtx-02-2201544-nero-nero.html"
-      },
-      {
-        "nome": "TRACKTOP U2212 NERO/FUCSIA",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/tracktop-minimal-sd-u2212-nerofuxia-nrofxa/minimal_sd_u2212_nero_fuxia.jpg",
-        "url_capo": "https://www.nuvolari.biz/tracktop-minimal-sd-u2212-nerofuxia-nrofxa.html"
-      },
-      {
-        "nome": "CALZE RAYZ BIANCO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/calzini-uomo/calza-so-rayz-white-white/2000003589838_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/calza-so-rayz-white-white.html"
-      }
-    ]
-  },
-  {
     "id_match": "04cb2a3288c6",
     "img_match": "nuvolari_db/outfit_images/04cb2a3288c6.webp",
     "nome_match": "FELPA UOMO LACOSTE GIROCOLLO NERA SH8868 + PANTALONE SPORTIVO UOMO NUVOLARI W3 NOTION NERO + SNEAKERS UOMO EXTR4 GTX NERE + GIUBBOTTO UOMO NUVOLARI 3 MARSH NERO + CAPPELLO BEANIE COLMAR ORIGINALS 50000036 NERO/STREET",
@@ -514,43 +477,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-weekend-offender-kettama-nero/2000003532025_1.jpg",
         "url_capo": "https://www.nuvolari.biz/cappello-beanie-weekend-offender-kettama-nero.html"
-      }
-    ]
-  },
-  {
-    "id_match": "05cd37eb1868",
-    "img_match": "nuvolari_db/outfit_images/05cd37eb1868.webp",
-    "nome_match": "FELPA UOMO NUVOLARI MUT NERO CON ZIP + PANTALONE UOMO NUVOLARI W3 PV5 TERRY NERO + SNEAKERS UOMO ADIDAS ORIGINALS CAMPUS 00s GREF/OWHT/VICBL + TRACKTOP UOMO LYLE & SCOTT DARK NAVY + CALZE RAYZ BIANCO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO NUVOLARI MUT NERO CON ZIP",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/con-cappuccio/felpa-w2-mut-nero-nero/2000003377336_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/felpa-w2-mut-nero-nero.html"
-      },
-      {
-        "nome": "PANTALONE UOMO NUVOLARI W3 PV5 TERRY NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w3-pv5-terry-nero-299/2000003583652_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w3-pv5-terry-nero-299.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO ADIDAS ORIGINALS CAMPUS 00s GREF/OWHT/VICBL",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/brands/adidas-originals/campus-00s-js3787-gref-owht-vicbl-gowv/s5870737_uni.jpg",
-        "url_capo": "https://www.nuvolari.biz/campus-00s-js3787-gref-owht-vicbl-gowv.html"
-      },
-      {
-        "nome": "TRACKTOP UOMO LYLE & SCOTT DARK NAVY",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/tracktop-ml2507v-dark-navy-z271/2000003405725_1.webp",
-        "url_capo": "https://www.nuvolari.biz/tracktop-ml2507v-dark-navy-z271.html"
-      },
-      {
-        "nome": "CALZE RAYZ BIANCO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/calzini-uomo/calza-so-rayz-white-white/2000003589838_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/calza-so-rayz-white-white.html"
       }
     ]
   },
@@ -1067,43 +993,6 @@
     ]
   },
   {
-    "id_match": "0e4c0bbe2235",
-    "img_match": "nuvolari_db/outfit_images/0e4c0bbe2235.webp",
-    "nome_match": "FELPA UOMO COLMAR ORIGINALS BIANCO + PANTALONE TUTA UOMO NUVOLARI GRIGIO + SNEAKERS UOMO ADIDAS ORIGINALS FORUM LOW CWHT/CBLK/CWHT + TRACKTOP DA UOMO FRED PERRY AVENA FETTUCCIA PIETRA SFUMATA + CAPPELLO BEANIE COLMAR ORIGINALS 50000096N NERO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO COLMAR ORIGINALS BIANCO",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/girocollo/felpa-6126-3yv-bianco-01/2000003439553_1.webp",
-        "url_capo": "https://www.nuvolari.biz/felpa-6126-3yv-bianco-01.html"
-      },
-      {
-        "nome": "PANTALONE TUTA UOMO NUVOLARI GRIGIO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w3-notion-grigio-901/2000003584468_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w3-notion-grigio-901.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO ADIDAS ORIGINALS FORUM LOW CWHT/CBLK/CWHT",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/brands/adidas-originals/forum-low-ew2-ih7830-cwht-cblk-cwht-cwht/frfrf.jpg",
-        "url_capo": "https://www.nuvolari.biz/forum-low-ew2-ih7830-cwht-cblk-cwht-cwht.html"
-      },
-      {
-        "nome": "TRACKTOP DA UOMO FRED PERRY AVENA FETTUCCIA PIETRA SFUMATA",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/tracktop-da-uomo-fred-perry-avena-fettuccia-pietra-sfumata/2000002892670_4.jpg",
-        "url_capo": "https://www.nuvolari.biz/tracktop-da-uomo-fred-perry-avena-fettuccia-pietra-sfumata.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE COLMAR ORIGINALS 50000096N NERO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-colmar-originals-50000096n-nero/e-50000096n2yb99-10-n.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-colmar-originals-50000096n-nero.html"
-      }
-    ]
-  },
-  {
     "id_match": "0e988ab3159a",
     "img_match": "nuvolari_db/outfit_images/0e988ab3159a.webp",
     "nome_match": "T-SHIRT UOMO BLACK RAGS GANGE BIANCO + PANTALACCIO UOMO RAYZ RIBEIRA DENIM BLU + SNEAKERS UOMO RALPH LAUREN MASTER COURT SIGNATURE BIANCO/NERO + BOMBER UOMO NUVOLARI OLIVER BLU + BEANIE UOMO NUVOLARI ANTRACITE",
@@ -1351,43 +1240,6 @@
     ]
   },
   {
-    "id_match": "13c778ac11ce",
-    "img_match": "nuvolari_db/outfit_images/13c778ac11ce.webp",
-    "nome_match": "PULL OVER SHIRTS BLACK-BLACK + PANTALONE CARGO UOMO PROJ3CT NOYZ BLACK + SNEAKERS UOMO UGG LOWMEL 1170750 CASTAGNA + GIUBBOTTO UOMO JB MITTWOCH HOBART BLACK + CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-    "capi": [
-      {
-        "nome": "PULL OVER SHIRTS BLACK-BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/piumini/pull-over-shirts-taion-100pml-1-black-black/2000002939672_4.webp",
-        "url_capo": "https://www.nuvolari.biz/pull-over-shirts-taion-100pml-1-black-black.html"
-      },
-      {
-        "nome": "PANTALONE CARGO UOMO PROJ3CT NOYZ BLACK",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/pantaloni/cargo/pantalone-w2-noyz-black-black/2000003340088_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalone-w2-noyz-black-black.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO UGG LOWMEL 1170750 CASTAGNA",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/scarpe/sneakers/sneakers-uomo-ugg-lowmel-1170750-castagna/1170750-che_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-uomo-ugg-lowmel-1170750-castagna.html"
-      },
-      {
-        "nome": "GIUBBOTTO UOMO JB MITTWOCH HOBART BLACK",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/giubbotti-uomo/giubbotto-hobart-black-black/2000002861058_4.webp",
-        "url_capo": "https://www.nuvolari.biz/giubbotto-hobart-black-black.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-weekend-offender-kettama-nero/2000003532025_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-weekend-offender-kettama-nero.html"
-      }
-    ]
-  },
-  {
     "id_match": "147387493031",
     "img_match": "nuvolari_db/outfit_images/147387493031.webp",
     "nome_match": "T-SHIRT UOMO NUVOLARI LOCK BIANCO + PANTALACCIO UOMO BLACK RAGS BURTON NERO + STIVALETTO UOMO CAMPER PELOTAS NERO + GIUBBOTTO UOMO WEEKEND OFFENDER LOMBARDO NERO + CAPPELLO BEANIE NUVOLARI W3 OZUNA GRIGIO MELANGE",
@@ -1425,43 +1277,6 @@
     ]
   },
   {
-    "id_match": "14d75b53c9c8",
-    "img_match": "nuvolari_db/outfit_images/14d75b53c9c8.webp",
-    "nome_match": "PULL OVER SHIRTS BLACK-BLACK + PANTALONE CARGO UOMO NUVOLARI JUSTIN GRIGIO + SCARPE UOMO S.W.C VARDEN CANVAS NERE + SMANICATO UOMO J.B. MITTWOCH KELSO PERLA + CAPPELLO BEANIE BAECKER MARS GRIGIO",
-    "capi": [
-      {
-        "nome": "PULL OVER SHIRTS BLACK-BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/piumini/pull-over-shirts-taion-100pml-1-black-black/2000002939672_4.webp",
-        "url_capo": "https://www.nuvolari.biz/pull-over-shirts-taion-100pml-1-black-black.html"
-      },
-      {
-        "nome": "PANTALONE CARGO UOMO NUVOLARI JUSTIN GRIGIO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/pantaloni/cargo/pantalone-w2-justin-grigio-grigio/2000003357222_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalone-w2-justin-grigio-grigio.html"
-      },
-      {
-        "nome": "SCARPE UOMO S.W.C VARDEN CANVAS NERE",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/varden-scarpe-canvas-black/2000002817147_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/varden-scarpe-canvas-black.html"
-      },
-      {
-        "nome": "SMANICATO UOMO J.B. MITTWOCH KELSO PERLA",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/smanicato/smanicato-kelso-perla-perla/2000003529407_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/smanicato-kelso-perla-perla.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE BAECKER MARS GRIGIO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-baecker-mars-grigio/2000003565405_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-baecker-mars-grigio.html"
-      }
-    ]
-  },
-  {
     "id_match": "1573de965a49",
     "img_match": "nuvolari_db/outfit_images/1573de965a49.webp",
     "nome_match": "FELPA UOMO BLACK RAGS KISO JACKET NERO + PANTALONE CARGO UOMO NUVOLARI JUSTIN GRIGIO + SNEAKERS UOMO GAELLE PARIS BIANCO + GIUBBOTTO UOMO BLACK RAGS COURT NERO + CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
@@ -1495,43 +1310,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-weekend-offender-kettama-nero/2000003532025_1.jpg",
         "url_capo": "https://www.nuvolari.biz/cappello-beanie-weekend-offender-kettama-nero.html"
-      }
-    ]
-  },
-  {
-    "id_match": "16085594e440",
-    "img_match": "nuvolari_db/outfit_images/16085594e440.webp",
-    "nome_match": "FELPA UOMO COLMAR ORIGINALS NERO (6126 3YV) + PANTALACCIO UOMO NUVOLARI LIAM NERO + SNEAKERS UOMO SUN68 TOM SOLID NERO + TRACKTOP U2212 NERO/FUCSIA + CALZE RAYZ BIANCO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO COLMAR ORIGINALS NERO (6126 3YV)",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/girocollo/felpa-6126-3yv-nero-99/2000003439508_1.webp",
-        "url_capo": "https://www.nuvolari.biz/felpa-6126-3yv-nero-99.html"
-      },
-      {
-        "nome": "PANTALACCIO UOMO NUVOLARI LIAM NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-nuvolari-nero3/2000002580010_5.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-nuvolari-nero3.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO SUN68 TOM SOLID NERO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/sneakers-uomo-tom-solid-z45101-nero-11/z45101_11-b_1920x1920.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-uomo-tom-solid-z45101-nero-11.html"
-      },
-      {
-        "nome": "TRACKTOP U2212 NERO/FUCSIA",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/tracktop-minimal-sd-u2212-nerofuxia-nrofxa/minimal_sd_u2212_nero_fuxia.jpg",
-        "url_capo": "https://www.nuvolari.biz/tracktop-minimal-sd-u2212-nerofuxia-nrofxa.html"
-      },
-      {
-        "nome": "CALZE RAYZ BIANCO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/calzini-uomo/calza-so-rayz-white-white/2000003589838_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/calza-so-rayz-white-white.html"
       }
     ]
   },
@@ -2011,43 +1789,6 @@
     ]
   },
   {
-    "id_match": "1e05ffc81ef3",
-    "img_match": "nuvolari_db/outfit_images/1e05ffc81ef3.webp",
-    "nome_match": "FELPA UOMO COLMAR ORIGINALS BIANCO + PANTALACCIO UOMO NUVOLARI LIAM NERO + SNEAKERS UOMO KEEN UNEEK TREKKER NERO MAPLE + TRACKTOP U2212 NERO/FUCSIA + CAPPELLO BEANIE COLMAR ORIGINALS 50000096N NERO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO COLMAR ORIGINALS BIANCO",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/girocollo/felpa-6126-3yv-bianco-01/2000003439553_1.webp",
-        "url_capo": "https://www.nuvolari.biz/felpa-6126-3yv-bianco-01.html"
-      },
-      {
-        "nome": "PANTALACCIO UOMO NUVOLARI LIAM NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-nuvolari-nero3/2000002580010_5.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-nuvolari-nero3.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO KEEN UNEEK TREKKER NERO MAPLE",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/scarpe/sneakers/sneakers-uomo-keen-uneek-trekker-nero-maple/181303_3.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-uomo-keen-uneek-trekker-nero-maple.html"
-      },
-      {
-        "nome": "TRACKTOP U2212 NERO/FUCSIA",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/tracktop-minimal-sd-u2212-nerofuxia-nrofxa/minimal_sd_u2212_nero_fuxia.jpg",
-        "url_capo": "https://www.nuvolari.biz/tracktop-minimal-sd-u2212-nerofuxia-nrofxa.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE COLMAR ORIGINALS 50000096N NERO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-colmar-originals-50000096n-nero/e-50000096n2yb99-10-n.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-colmar-originals-50000096n-nero.html"
-      }
-    ]
-  },
-  {
     "id_match": "1e5c76348bca",
     "img_match": "nuvolari_db/outfit_images/1e5c76348bca.webp",
     "nome_match": "T-SHIRT UOMO RAYZ CHUCK NERO + PANTALONE CARGO UOMO PROJ3CT NAYT BLACK ACID + SNEAKERS UOMO ADIDAS ORIGINALS CAMPUS 00s ALUM/OWHT/CGR + BOMBER UOMO BLACK RAGS KANSAS NERO + CAPPELLO PALM ANGELS NERO",
@@ -2451,43 +2192,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/brands/lacoste/cappello-uomo-lacoste-black/cappello-uomo-lacoste-black_1.webp",
         "url_capo": "https://www.nuvolari.biz/cappello-uomo-lacoste-black.html"
-      }
-    ]
-  },
-  {
-    "id_match": "2747c9b0d0c8",
-    "img_match": "nuvolari_db/outfit_images/2747c9b0d0c8.webp",
-    "nome_match": "PULL OVER SHIRTS BLACK-BLACK + PANTALONE UOMO BLACK RAGS KB SCUBA NERO + SNEAKERS UOMO GAELLE PARIS BIANCO + GIUBBOTTO UOMO BLACK RAGS LAMBETH NERO + CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-    "capi": [
-      {
-        "nome": "PULL OVER SHIRTS BLACK-BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/piumini/pull-over-shirts-taion-100pml-1-black-black/2000002939672_4.webp",
-        "url_capo": "https://www.nuvolari.biz/pull-over-shirts-taion-100pml-1-black-black.html"
-      },
-      {
-        "nome": "PANTALONE UOMO BLACK RAGS KB SCUBA NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/pantaloni/cargo/pantalone-uomo-blackrugs-kb-scuba-nero-nero/2000003139934_1.webp",
-        "url_capo": "https://www.nuvolari.biz/pantalone-uomo-blackrugs-kb-scuba-nero-nero.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO GAELLE PARIS BIANCO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/sneakers-gacam00150-bianco-b01/2000003407873_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-gacam00150-bianco-b01.html"
-      },
-      {
-        "nome": "GIUBBOTTO UOMO BLACK RAGS LAMBETH NERO",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/giacche-in-pelle-uomo/giubbotto-uomo-black-rags-gb-lambeth-nero/2000003404414_1.webp",
-        "url_capo": "https://www.nuvolari.biz/giubbotto-uomo-black-rags-gb-lambeth-nero.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-weekend-offender-kettama-nero/2000003532025_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-weekend-offender-kettama-nero.html"
       }
     ]
   },
@@ -4701,43 +4405,6 @@
     ]
   },
   {
-    "id_match": "46c26135e3ec",
-    "img_match": "nuvolari_db/outfit_images/46c26135e3ec.webp",
-    "nome_match": "PULL OVER SHIRTS BLACK-BLACK + PANTALONE UOMO LYLE & SCOTT JET BLACK + SNEAKERS UOMO UGG LOWMEL 1170750 CASTAGNA + GIUBBOTTO UOMO BLACK RAGS COURT NERO + CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-    "capi": [
-      {
-        "nome": "PULL OVER SHIRTS BLACK-BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/piumini/pull-over-shirts-taion-100pml-1-black-black/2000002939672_4.webp",
-        "url_capo": "https://www.nuvolari.biz/pull-over-shirts-taion-100pml-1-black-black.html"
-      },
-      {
-        "nome": "PANTALONE UOMO LYLE & SCOTT JET BLACK",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/pantaloni/cargo/pantalone-uomo-lyle-scott-tr2111ita-jet-black-z865/2000003150755_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalone-uomo-lyle-scott-tr2111ita-jet-black-z865.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO UGG LOWMEL 1170750 CASTAGNA",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/scarpe/sneakers/sneakers-uomo-ugg-lowmel-1170750-castagna/1170750-che_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-uomo-ugg-lowmel-1170750-castagna.html"
-      },
-      {
-        "nome": "GIUBBOTTO UOMO BLACK RAGS COURT NERO",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/giubbotti-uomo/giubbotto-gb-court-nero-150/2000003402984_1.webp",
-        "url_capo": "https://www.nuvolari.biz/giubbotto-gb-court-nero-150.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-weekend-offender-kettama-nero/2000003532025_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-weekend-offender-kettama-nero.html"
-      }
-    ]
-  },
-  {
     "id_match": "478b456cadc3",
     "img_match": "nuvolari_db/outfit_images/478b456cadc3.webp",
     "nome_match": "FELPA UOMO NUVOLARI CRUZ BLACK (W3 CRUZ) + PANTALONE UOMO NUVOLARI W3 PV5 TERRY BEIGE + SNEAKERS UOMO COLMAR ORIGINALS BRADBURY CHROMATIC WHITE + SMANICATO UOMO BLAUER DANNY NERO/BEIGE + CAPPELLO BEANIE COLMAR ORIGINALS 50000036 NERO/STREET",
@@ -4956,80 +4623,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-colmar-originals-50000096n-grigio-melange/e-50000096n2yb21-10-n.jpg",
         "url_capo": "https://www.nuvolari.biz/cappello-beanie-colmar-originals-50000096n-grigio-melange.html"
-      }
-    ]
-  },
-  {
-    "id_match": "4c6cd68044b1",
-    "img_match": "nuvolari_db/outfit_images/4c6cd68044b1.webp",
-    "nome_match": "FELPA SMANICATA UOMO NUVOLARI LUXOR NERO + PANTALACCIO UOMO NUVOLARI BRANDO GRIGIO + SNEAKERS UOMO RALPH LAUREN MASTER COURT SIGNATURE BIANCO/NERO + SMANICATO UOMO BLAUER DANNY NERO/BEIGE + CAPPELLO BEANIE COLMAR ORIGINALS 50000036 NERO/STREET",
-    "capi": [
-      {
-        "nome": "FELPA SMANICATA UOMO NUVOLARI LUXOR NERO",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/felpa-smanicata-uomo-nuvolari-luxor-nero/2000003598243_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/felpa-smanicata-uomo-nuvolari-luxor-nero.html"
-      },
-      {
-        "nome": "PANTALACCIO UOMO NUVOLARI BRANDO GRIGIO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w2-pm-brando-grigio-m-g058/2000003351107_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w2-pm-brando-grigio-m-g058.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO RALPH LAUREN MASTER COURT SIGNATURE BIANCO/NERO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/scarpe/sneakers/sneakers-uomo-ralph-lauren-master-court-signature-bianco-nero/p17938_1_.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-uomo-ralph-lauren-master-court-signature-bianco-nero.html"
-      },
-      {
-        "nome": "SMANICATO UOMO BLAUER DANNY NERO/BEIGE",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/smanicato/smanicato-danny-blux02055-005958-nero-beige-999ei/261-blauer-26sblux02184999et.jpg",
-        "url_capo": "https://www.nuvolari.biz/smanicato-danny-blux02055-005958-nero-beige-999ei.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE COLMAR ORIGINALS 50000036 NERO/STREET",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-colmar-originals-50000036-nero-street/e-500000362yu961-10-n.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-colmar-originals-50000036-nero-street.html"
-      }
-    ]
-  },
-  {
-    "id_match": "4da2dd666caa",
-    "img_match": "nuvolari_db/outfit_images/4da2dd666caa.webp",
-    "nome_match": "PULL OVER SHIRTS BLACK-BLACK + PANTALONE CARGO UOMO PROJ3CT NOYZ BLACK + SNEAKERS UOMO GAELLE PARIS BIANCO + SMANICATO UOMO J.B. MITTWOCH KELSO PERLA + CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-    "capi": [
-      {
-        "nome": "PULL OVER SHIRTS BLACK-BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/piumini/pull-over-shirts-taion-100pml-1-black-black/2000002939672_4.webp",
-        "url_capo": "https://www.nuvolari.biz/pull-over-shirts-taion-100pml-1-black-black.html"
-      },
-      {
-        "nome": "PANTALONE CARGO UOMO PROJ3CT NOYZ BLACK",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/pantaloni/cargo/pantalone-w2-noyz-black-black/2000003340088_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalone-w2-noyz-black-black.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO GAELLE PARIS BIANCO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/sneakers-gacam00150-bianco-b01/2000003407873_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-gacam00150-bianco-b01.html"
-      },
-      {
-        "nome": "SMANICATO UOMO J.B. MITTWOCH KELSO PERLA",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/smanicato/smanicato-kelso-perla-perla/2000003529407_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/smanicato-kelso-perla-perla.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-weekend-offender-kettama-nero/2000003532025_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-weekend-offender-kettama-nero.html"
       }
     ]
   },
@@ -5548,43 +5141,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-colmar-originals-50000036-nero-street/e-500000362yu961-10-n.jpg",
         "url_capo": "https://www.nuvolari.biz/cappello-beanie-colmar-originals-50000036-nero-street.html"
-      }
-    ]
-  },
-  {
-    "id_match": "54be0d2f1360",
-    "img_match": "nuvolari_db/outfit_images/54be0d2f1360.webp",
-    "nome_match": "FELPA 8235 WC 8235 NAVY/BOTANICAL-68 + PANTALONE UOMO NUVOLARI W3 PV5 TERRY NERO + SNEAKERS UOMO EXTR4 U&KN GTX 02 NERO + TRACKTOP DA UOMO FRED PERRY AVENA FETTUCCIA PIETRA SFUMATA + CALZE RAYZ BIANCO",
-    "capi": [
-      {
-        "nome": "FELPA 8235 WC 8235 NAVY/BOTANICAL-68",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/con-cappuccio/felpa-colmar-wc-8235-navy-botanical-68/img_0453_5.webp",
-        "url_capo": "https://www.nuvolari.biz/felpa-colmar-wc-8235-navy-botanical-68.html"
-      },
-      {
-        "nome": "PANTALONE UOMO NUVOLARI W3 PV5 TERRY NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w3-pv5-terry-nero-299/2000003583652_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w3-pv5-terry-nero-299.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO EXTR4 U&KN GTX 02 NERO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/scarpe/sneakers/sneakers-u-kn-gtx-02-2201544-nero-nero/202622201544_1_ffe3.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-u-kn-gtx-02-2201544-nero-nero.html"
-      },
-      {
-        "nome": "TRACKTOP DA UOMO FRED PERRY AVENA FETTUCCIA PIETRA SFUMATA",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/tracktop-da-uomo-fred-perry-avena-fettuccia-pietra-sfumata/2000002892670_4.jpg",
-        "url_capo": "https://www.nuvolari.biz/tracktop-da-uomo-fred-perry-avena-fettuccia-pietra-sfumata.html"
-      },
-      {
-        "nome": "CALZE RAYZ BIANCO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/calzini-uomo/calza-so-rayz-white-white/2000003589838_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/calza-so-rayz-white-white.html"
       }
     ]
   },
@@ -6607,43 +6163,6 @@
     ]
   },
   {
-    "id_match": "6aaca067cd87",
-    "img_match": "nuvolari_db/outfit_images/6aaca067cd87.webp",
-    "nome_match": "FELPA UOMO LYLE & SCOTT ZIP JET BLACK + PANTALONE TUTA UOMO NUVOLARI GRIGIO + SNEAKERS UOMO SUN68 TOM SOLID GRIGIO + TRACKTOP DA UOMO FRED PERRY AVENA FETTUCCIA PIETRA SFUMATA + CAPPELLO BEANIE COLMAR ORIGINALS 50000096N NERO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO LYLE & SCOTT ZIP JET BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/felpa-uomo-lyle-scott-ml2148v-jet-black-z865/2000003149766_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/felpa-uomo-lyle-scott-ml2148v-jet-black-z865.html"
-      },
-      {
-        "nome": "PANTALONE TUTA UOMO NUVOLARI GRIGIO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w3-notion-grigio-901/2000003584468_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w3-notion-grigio-901.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO SUN68 TOM SOLID GRIGIO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/tom-solid-z45101-grigio-47/z45101_47-b_1920x1920.jpg",
-        "url_capo": "https://www.nuvolari.biz/tom-solid-z45101-grigio-47.html"
-      },
-      {
-        "nome": "TRACKTOP DA UOMO FRED PERRY AVENA FETTUCCIA PIETRA SFUMATA",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/tracktop-da-uomo-fred-perry-avena-fettuccia-pietra-sfumata/2000002892670_4.jpg",
-        "url_capo": "https://www.nuvolari.biz/tracktop-da-uomo-fred-perry-avena-fettuccia-pietra-sfumata.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE COLMAR ORIGINALS 50000096N NERO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-colmar-originals-50000096n-nero/e-50000096n2yb99-10-n.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-colmar-originals-50000096n-nero.html"
-      }
-    ]
-  },
-  {
     "id_match": "6ae9c5c5242a",
     "img_match": "nuvolari_db/outfit_images/6ae9c5c5242a.webp",
     "nome_match": "FELPA UOMO LACOSTE GIROCOLLO NERA SH8868 + PANTALONE UOMO BLACK RAGS BURTON NERO + SNEAKERS UOMO ELLESSE LS 914 TOFU + SMANICATO UOMO BLAUER DANNY NERO + CAPPELLO UOMO LACOSTE BLACK",
@@ -7150,43 +6669,6 @@
     ]
   },
   {
-    "id_match": "73136dd8d53c",
-    "img_match": "nuvolari_db/outfit_images/73136dd8d53c.webp",
-    "nome_match": "PULL OVER SHIRTS BLACK-BLACK + PANTALONE CARGO UOMO NUVOLARI JUSTIN GRIGIO + SNEAKERS UOMO GAELLE PARIS BIANCO + GIUBBOTTO UOMO BLACK RAGS UTAH NERO + CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-    "capi": [
-      {
-        "nome": "PULL OVER SHIRTS BLACK-BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/piumini/pull-over-shirts-taion-100pml-1-black-black/2000002939672_4.webp",
-        "url_capo": "https://www.nuvolari.biz/pull-over-shirts-taion-100pml-1-black-black.html"
-      },
-      {
-        "nome": "PANTALONE CARGO UOMO NUVOLARI JUSTIN GRIGIO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/pantaloni/cargo/pantalone-w2-justin-grigio-grigio/2000003357222_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalone-w2-justin-grigio-grigio.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO GAELLE PARIS BIANCO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/sneakers-gacam00150-bianco-b01/2000003407873_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-gacam00150-bianco-b01.html"
-      },
-      {
-        "nome": "GIUBBOTTO UOMO BLACK RAGS UTAH NERO",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/giubbotto-gb-utah-nero-11/2000003404506_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/giubbotto-gb-utah-nero-11.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-weekend-offender-kettama-nero/2000003532025_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-weekend-offender-kettama-nero.html"
-      }
-    ]
-  },
-  {
     "id_match": "73a4cd44e371",
     "img_match": "nuvolari_db/outfit_images/73a4cd44e371.webp",
     "nome_match": "T-SHIRT UOMO ALPHA INDUSTRIES BERLIN CANDY TEE BLACK + PANTALONE CARGO UOMO NUVOLARI JUSTIN GRIGIO + SNEAKERS UOMO RALPH LAUREN MASTERS COURT NERO/ECRU + GIUBBOTTO UOMO SAVE THE DUCK EZRA BLACK + CAPPELLO BAECKER JELLY BEANIE BLACK",
@@ -7399,43 +6881,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-colmar-originals-50000056-nero/e-500000561yu99-10-n_1.jpg",
         "url_capo": "https://www.nuvolari.biz/cappello-beanie-colmar-originals-50000056-nero.html"
-      }
-    ]
-  },
-  {
-    "id_match": "785875d14c03",
-    "img_match": "nuvolari_db/outfit_images/785875d14c03.webp",
-    "nome_match": "PULL OVER SHIRTS BLACK-BLACK + PANTALONE UOMO LYLE & SCOTT JET BLACK + SNEAKERS UOMO GAELLE PARIS BIANCO + GIUBBOTTO BLACK RAGS UOMO KAMET NERO + CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-    "capi": [
-      {
-        "nome": "PULL OVER SHIRTS BLACK-BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/piumini/pull-over-shirts-taion-100pml-1-black-black/2000002939672_4.webp",
-        "url_capo": "https://www.nuvolari.biz/pull-over-shirts-taion-100pml-1-black-black.html"
-      },
-      {
-        "nome": "PANTALONE UOMO LYLE & SCOTT JET BLACK",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/pantaloni/cargo/pantalone-uomo-lyle-scott-tr2111ita-jet-black-z865/2000003150755_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalone-uomo-lyle-scott-tr2111ita-jet-black-z865.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO GAELLE PARIS BIANCO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/sneakers-gacam00150-bianco-b01/2000003407873_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-gacam00150-bianco-b01.html"
-      },
-      {
-        "nome": "GIUBBOTTO BLACK RAGS UOMO KAMET NERO",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/giacche-in-pelle-uomo/giubbotto-kamet-nero-nero/8058032653239_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/giubbotto-kamet-nero-nero.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-weekend-offender-kettama-nero/2000003532025_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-weekend-offender-kettama-nero.html"
       }
     ]
   },
@@ -7806,43 +7251,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/sciarpe/sciarpa-w2-dawson-grigio-1953/3a_1_20.jpg",
         "url_capo": "https://www.nuvolari.biz/sciarpa-w2-dawson-grigio-1953.html"
-      }
-    ]
-  },
-  {
-    "id_match": "7b6eacc56830",
-    "img_match": "nuvolari_db/outfit_images/7b6eacc56830.webp",
-    "nome_match": "FELPA UOMO COLMAR CON CAPPUCCIO NERA + PANTALONE UOMO NUVOLARI W3 PV5 TERRY NERO + SNEAKERS UOMO ADIDAS ORIGINALS CAMPUS 00s GREF/OWHT/VICBL + TRACKTOP UOMO LYLE & SCOTT DARK NAVY + CALZE RAYZ BIANCO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO COLMAR CON CAPPUCCIO NERA",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/con-cappuccio/felpa-62000049r-1wx-nero-99/e-62000049r1wx99-10-n.webp",
-        "url_capo": "https://www.nuvolari.biz/felpa-62000049r-1wx-nero-99.html"
-      },
-      {
-        "nome": "PANTALONE UOMO NUVOLARI W3 PV5 TERRY NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w3-pv5-terry-nero-299/2000003583652_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w3-pv5-terry-nero-299.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO ADIDAS ORIGINALS CAMPUS 00s GREF/OWHT/VICBL",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/brands/adidas-originals/campus-00s-js3787-gref-owht-vicbl-gowv/s5870737_uni.jpg",
-        "url_capo": "https://www.nuvolari.biz/campus-00s-js3787-gref-owht-vicbl-gowv.html"
-      },
-      {
-        "nome": "TRACKTOP UOMO LYLE & SCOTT DARK NAVY",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/tracktop-ml2507v-dark-navy-z271/2000003405725_1.webp",
-        "url_capo": "https://www.nuvolari.biz/tracktop-ml2507v-dark-navy-z271.html"
-      },
-      {
-        "nome": "CALZE RAYZ BIANCO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/calzini-uomo/calza-so-rayz-white-white/2000003589838_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/calza-so-rayz-white-white.html"
       }
     ]
   },
@@ -9346,43 +8754,6 @@
     ]
   },
   {
-    "id_match": "924fbb13583e",
-    "img_match": "nuvolari_db/outfit_images/924fbb13583e.webp",
-    "nome_match": "PULL OVER SHIRTS BLACK-BLACK + PANTALONE UOMO BLACK RAGS KB SCUBA NERO + SNEAKERS UOMO UGG LOWMEL 1170750 CASTAGNA + GIUBBOTTO UOMO BLACK RAGS HAMLET NERO + CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-    "capi": [
-      {
-        "nome": "PULL OVER SHIRTS BLACK-BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/piumini/pull-over-shirts-taion-100pml-1-black-black/2000002939672_4.webp",
-        "url_capo": "https://www.nuvolari.biz/pull-over-shirts-taion-100pml-1-black-black.html"
-      },
-      {
-        "nome": "PANTALONE UOMO BLACK RAGS KB SCUBA NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/pantaloni/cargo/pantalone-uomo-blackrugs-kb-scuba-nero-nero/2000003139934_1.webp",
-        "url_capo": "https://www.nuvolari.biz/pantalone-uomo-blackrugs-kb-scuba-nero-nero.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO UGG LOWMEL 1170750 CASTAGNA",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/scarpe/sneakers/sneakers-uomo-ugg-lowmel-1170750-castagna/1170750-che_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-uomo-ugg-lowmel-1170750-castagna.html"
-      },
-      {
-        "nome": "GIUBBOTTO UOMO BLACK RAGS HAMLET NERO",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/giubbotti-uomo/giubbotto-gb-hamlet-nero-19/2000003404094_1.webp",
-        "url_capo": "https://www.nuvolari.biz/giubbotto-gb-hamlet-nero-19.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-weekend-offender-kettama-nero/2000003532025_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-weekend-offender-kettama-nero.html"
-      }
-    ]
-  },
-  {
     "id_match": "927215dfe286",
     "img_match": "nuvolari_db/outfit_images/927215dfe286.webp",
     "nome_match": "FELPA UOMO PROJ3CT FAUN BLACK + PANTALONE CARGO UOMO NUVOLARI 2.0 TERENCE NERO + SCARPE UOMO S.W.C VARDEN CANVAS NERE + GIUBBOTTO UOMO BLACK RAGS HAMLET NERO + CAPPELLO BEANIE WEEKEND OFFENDER KETTAMA NERO (AC3B03)",
@@ -9663,43 +9034,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-baecker-mars-grigio/2000003565405_1.jpg",
         "url_capo": "https://www.nuvolari.biz/cappello-beanie-baecker-mars-grigio.html"
-      }
-    ]
-  },
-  {
-    "id_match": "9850073ab44b",
-    "img_match": "nuvolari_db/outfit_images/9850073ab44b.webp",
-    "nome_match": "FELPA UOMO LACOSTE CAPPUCCIO ZIP NERA SH8864 + PANTALACCIO UOMO NUVOLARI LIAM NERO + SNEAKERS UOMO EXTR4 U&KN GTX 02 NERO + TRACKTOP U2212 NERO/FUCSIA + CALZE RAYZ BIANCO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO LACOSTE CAPPUCCIO ZIP NERA SH8864",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/con-cappuccio/felpa-sh8864-black-031/8864.webp",
-        "url_capo": "https://www.nuvolari.biz/felpa-sh8864-black-031.html"
-      },
-      {
-        "nome": "PANTALACCIO UOMO NUVOLARI LIAM NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-nuvolari-nero3/2000002580010_5.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-nuvolari-nero3.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO EXTR4 U&KN GTX 02 NERO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/scarpe/sneakers/sneakers-u-kn-gtx-02-2201544-nero-nero/202622201544_1_ffe3.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-u-kn-gtx-02-2201544-nero-nero.html"
-      },
-      {
-        "nome": "TRACKTOP U2212 NERO/FUCSIA",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/tracktop-minimal-sd-u2212-nerofuxia-nrofxa/minimal_sd_u2212_nero_fuxia.jpg",
-        "url_capo": "https://www.nuvolari.biz/tracktop-minimal-sd-u2212-nerofuxia-nrofxa.html"
-      },
-      {
-        "nome": "CALZE RAYZ BIANCO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/calzini-uomo/calza-so-rayz-white-white/2000003589838_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/calza-so-rayz-white-white.html"
       }
     ]
   },
@@ -10317,43 +9651,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/sciarpe/sciarpa-nuvolari-wc-rhodes-atxnero-atxnero-wc-rhodes-atx-nero-atx-nero/img_7161_4.webp",
         "url_capo": "https://www.nuvolari.biz/sciarpa-nuvolari-wc-rhodes-atxnero-atxnero-wc-rhodes-atx-nero-atx-nero.html"
-      }
-    ]
-  },
-  {
-    "id_match": "a1ba3ef1e737",
-    "img_match": "nuvolari_db/outfit_images/a1ba3ef1e737.webp",
-    "nome_match": "FELPA SMANICATA UOMO NUVOLARI LUXOR NERO + PANTALACCIO UOMO NUVOLARI BRANDO GRIGIO + SNEAKERS UOMO COLMAR ORIGINALS BRADBURY CHROMATIC WHITE + SMANICATO UOMO BLAUER DANNY NERO + CAPPELLO BEANIE COLMAR ORIGINALS 50000036 NERO/STREET",
-    "capi": [
-      {
-        "nome": "FELPA SMANICATA UOMO NUVOLARI LUXOR NERO",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/felpa-smanicata-uomo-nuvolari-luxor-nero/2000003598243_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/felpa-smanicata-uomo-nuvolari-luxor-nero.html"
-      },
-      {
-        "nome": "PANTALACCIO UOMO NUVOLARI BRANDO GRIGIO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w2-pm-brando-grigio-m-g058/2000003351107_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w2-pm-brando-grigio-m-g058.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO COLMAR ORIGINALS BRADBURY CHROMATIC WHITE",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/bradbury-uomo-colmar-originals-chromatic-bradb-c-white-146/bradb_c_white-146_1_.jpg",
-        "url_capo": "https://www.nuvolari.biz/bradbury-uomo-colmar-originals-chromatic-bradb-c-white-146.html"
-      },
-      {
-        "nome": "SMANICATO UOMO BLAUER DANNY NERO",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/smanicato/smanicato-danny-blux02184-005958-nero-999et/blauer8_a.webp",
-        "url_capo": "https://www.nuvolari.biz/smanicato-danny-blux02184-005958-nero-999et.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE COLMAR ORIGINALS 50000036 NERO/STREET",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-colmar-originals-50000036-nero-street/e-500000362yu961-10-n.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-colmar-originals-50000036-nero-street.html"
       }
     ]
   },
@@ -11179,43 +10476,6 @@
     ]
   },
   {
-    "id_match": "b5194002c441",
-    "img_match": "nuvolari_db/outfit_images/b5194002c441.webp",
-    "nome_match": "PULL OVER SHIRTS BLACK-BLACK + PANTALONE CARGO UOMO PROJ3CT NOYZ BLACK + SCARPE UOMO S.W.C VARDEN CANVAS NERE + GIUBBOTTO UOMO JB MITTWOCH HOBART BLACK + CAPPELLO BEANIE BAECKER MARS GRIGIO",
-    "capi": [
-      {
-        "nome": "PULL OVER SHIRTS BLACK-BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/piumini/pull-over-shirts-taion-100pml-1-black-black/2000002939672_4.webp",
-        "url_capo": "https://www.nuvolari.biz/pull-over-shirts-taion-100pml-1-black-black.html"
-      },
-      {
-        "nome": "PANTALONE CARGO UOMO PROJ3CT NOYZ BLACK",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/pantaloni/cargo/pantalone-w2-noyz-black-black/2000003340088_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalone-w2-noyz-black-black.html"
-      },
-      {
-        "nome": "SCARPE UOMO S.W.C VARDEN CANVAS NERE",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/varden-scarpe-canvas-black/2000002817147_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/varden-scarpe-canvas-black.html"
-      },
-      {
-        "nome": "GIUBBOTTO UOMO JB MITTWOCH HOBART BLACK",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/giubbotti-uomo/giubbotto-hobart-black-black/2000002861058_4.webp",
-        "url_capo": "https://www.nuvolari.biz/giubbotto-hobart-black-black.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE BAECKER MARS GRIGIO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-baecker-mars-grigio/2000003565405_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-baecker-mars-grigio.html"
-      }
-    ]
-  },
-  {
     "id_match": "b5272ab6ec48",
     "img_match": "nuvolari_db/outfit_images/b5272ab6ec48.webp",
     "nome_match": "FELPA UOMO BLACK RAGS MOIWA NERO + PANTALONE UOMO BLACK RAGS REVOLUT NERO + SCARPA UOMO UGG TASMAN WEATHER HYBRID BIRCH/WHT PEPP + GIUBBOTTO UOMO BLAUER WAVE NERO + BEANIE U.S.POLO THEO ANTRACITE",
@@ -11502,43 +10762,6 @@
         "tipo_di_capo": "outerwear",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/technician-windbraker-jk3a01-black-black/2000003378005_1.jpg",
         "url_capo": "https://www.nuvolari.biz/technician-windbraker-jk3a01-black-black.html"
-      },
-      {
-        "nome": "CALZE RAYZ NERO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/calzini-uomo/calza-so-rayz-black-black/2000003589821_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/calza-so-rayz-black-black.html"
-      }
-    ]
-  },
-  {
-    "id_match": "bb68f446cabf",
-    "img_match": "nuvolari_db/outfit_images/bb68f446cabf.webp",
-    "nome_match": "FELPA UOMO COLMAR ORIGINALS BIANCO + PANTALONE UOMO NUVOLARI SINTI NERO + SNEAKERS UOMO DIADORA B.56 ICONA BIANCO/ROSSO + TRACKTOP UOMO LYLE & SCOTT DARK NAVY + CALZE RAYZ NERO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO COLMAR ORIGINALS BIANCO",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/girocollo/felpa-6126-3yv-bianco-01/2000003439553_1.webp",
-        "url_capo": "https://www.nuvolari.biz/felpa-6126-3yv-bianco-01.html"
-      },
-      {
-        "nome": "PANTALONE UOMO NUVOLARI SINTI NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w3-pl-sinti-nero-100/2000003541096_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w3-pl-sinti-nero-100.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO DIADORA B.56 ICONA BIANCO/ROSSO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/b-56-uomo-diadora-icona-180124-bianco-rosso-c0823/2000002907862_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/b-56-uomo-diadora-icona-180124-bianco-rosso-c0823.html"
-      },
-      {
-        "nome": "TRACKTOP UOMO LYLE & SCOTT DARK NAVY",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/tracktop-ml2507v-dark-navy-z271/2000003405725_1.webp",
-        "url_capo": "https://www.nuvolari.biz/tracktop-ml2507v-dark-navy-z271.html"
       },
       {
         "nome": "CALZE RAYZ NERO",
@@ -11983,43 +11206,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/cappelli/cappello-trucker-deus-ex-machina-marsden-nero/d263mha331-marsden_20trucker-black-08.jpg",
         "url_capo": "https://www.nuvolari.biz/cappello-trucker-deus-ex-machina-marsden-nero.html"
-      }
-    ]
-  },
-  {
-    "id_match": "c6837183e104",
-    "img_match": "nuvolari_db/outfit_images/c6837183e104.webp",
-    "nome_match": "LE VRAI 4.0 CLAUDE K-WAY X PROJ3CT WHITE + PANTALONE  BLACK-BLACK + STIVALETTI CHELSEA DONNA BUFFALO ASPEN NERI + GIUBBOTTO REVERSE BLK/DUK GREEN + CALZE DONNA HINNOMINATE PANNA",
-    "capi": [
-      {
-        "nome": "LE VRAI 4.0 CLAUDE K-WAY X PROJ3CT WHITE",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/giacca-le-vrai-4-0-claude-x-proj3ct/giacca_projk.webp",
-        "url_capo": "https://www.nuvolari.biz/giacca-le-vrai-4-0-claude-x-proj3ct.html"
-      },
-      {
-        "nome": "PANTALONE  BLACK-BLACK",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/pantaloni/chinos/pantalone-w1-tiger-pant-black-black/2000002751847_4_1_1.webp",
-        "url_capo": "https://www.nuvolari.biz/pantalone-w1-tiger-pant-black-black.html"
-      },
-      {
-        "nome": "STIVALETTI CHELSEA DONNA BUFFALO ASPEN NERI",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-donna/scarpe-donna/w-aspen-chelsea-1270107-black-black/1270107.jpg",
-        "url_capo": "https://www.nuvolari.biz/w-aspen-chelsea-1270107-black-black.html"
-      },
-      {
-        "nome": "GIUBBOTTO REVERSE BLK/DUK GREEN",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/giubbotti/giubbotti-uomo/giubbotto-reverse-ewf-vn0a5fpt-blk-duk-green-q461/2000002661023_1.webp",
-        "url_capo": "https://www.nuvolari.biz/giubbotto-reverse-ewf-vn0a5fpt-blk-duk-green-q461.html"
-      },
-      {
-        "nome": "CALZE DONNA HINNOMINATE PANNA",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/calzini-uomo/w-calza-hmacw00313-sale-bi86/2000003571857_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/w-calza-hmacw00313-sale-bi86.html"
       }
     ]
   },
@@ -13190,43 +12376,6 @@
     ]
   },
   {
-    "id_match": "d7a3889dfd40",
-    "img_match": "nuvolari_db/outfit_images/d7a3889dfd40.webp",
-    "nome_match": "FELPA UOMO COLMAR ORIGINALS NERO (6126 3YV) + PANTALONE TUTA UOMO NUVOLARI GRIGIO + SNEAKERS UOMO SUN68 TOM SOLID NERO + TRACKTOP UOMO FRED PERRY OATMEAL/WRMGRY + CAPPELLO BEANIE COLMAR ORIGINALS 50000096N NERO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO COLMAR ORIGINALS NERO (6126 3YV)",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/girocollo/felpa-6126-3yv-nero-99/2000003439508_1.webp",
-        "url_capo": "https://www.nuvolari.biz/felpa-6126-3yv-nero-99.html"
-      },
-      {
-        "nome": "PANTALONE TUTA UOMO NUVOLARI GRIGIO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w3-notion-grigio-901/2000003584468_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w3-notion-grigio-901.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO SUN68 TOM SOLID NERO",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/sneakers-uomo-tom-solid-z45101-nero-11/z45101_11-b_1920x1920.jpg",
-        "url_capo": "https://www.nuvolari.biz/sneakers-uomo-tom-solid-z45101-nero-11.html"
-      },
-      {
-        "nome": "TRACKTOP UOMO FRED PERRY OATMEAL/WRMGRY",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/tracktop-j5557-oatmeal-wrmgry-v57p/j5557_v57_v2_q124_flatfront.jpg",
-        "url_capo": "https://www.nuvolari.biz/tracktop-j5557-oatmeal-wrmgry-v57p.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE COLMAR ORIGINALS 50000096N NERO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-colmar-originals-50000096n-nero/e-50000096n2yb99-10-n.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-colmar-originals-50000096n-nero.html"
-      }
-    ]
-  },
-  {
     "id_match": "d9a10fa55858",
     "img_match": "nuvolari_db/outfit_images/d9a10fa55858.webp",
     "nome_match": "FELPA DONNA RAYZ ANITTA NERO + JEANS DONNA BOOTY PROJ3CT BLACK + SNEAKERS DONNA BUFFALO YUNO NERE + GIACCA A VENTO TERMICA NASA ALPHA INDUSTRIES SPEED RED + CAPPELLO PALM ANGELS NERO",
@@ -13334,43 +12483,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-weekend-offender-kettama-nero/2000003532025_1.jpg",
         "url_capo": "https://www.nuvolari.biz/cappello-beanie-weekend-offender-kettama-nero.html"
-      }
-    ]
-  },
-  {
-    "id_match": "dc4dd0e84619",
-    "img_match": "nuvolari_db/outfit_images/dc4dd0e84619.webp",
-    "nome_match": "FELPA UOMO LYLE & SCOTT ZIP JET BLACK + PANTALONE TUTA UOMO NUVOLARI GRIGIO + SNEAKERS UOMO ADIDAS ORIGINALS FORUM LOW CWHT/CBLK/CWHT + TRACKTOP UOMO FRED PERRY OATMEAL/WRMGRY + CAPPELLO BEANIE COLMAR ORIGINALS 50000096N NERO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO LYLE & SCOTT ZIP JET BLACK",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/felpa-uomo-lyle-scott-ml2148v-jet-black-z865/2000003149766_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/felpa-uomo-lyle-scott-ml2148v-jet-black-z865.html"
-      },
-      {
-        "nome": "PANTALONE TUTA UOMO NUVOLARI GRIGIO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w3-notion-grigio-901/2000003584468_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w3-notion-grigio-901.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO ADIDAS ORIGINALS FORUM LOW CWHT/CBLK/CWHT",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/brands/adidas-originals/forum-low-ew2-ih7830-cwht-cblk-cwht-cwht/frfrf.jpg",
-        "url_capo": "https://www.nuvolari.biz/forum-low-ew2-ih7830-cwht-cblk-cwht-cwht.html"
-      },
-      {
-        "nome": "TRACKTOP UOMO FRED PERRY OATMEAL/WRMGRY",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/tracktop-j5557-oatmeal-wrmgry-v57p/j5557_v57_v2_q124_flatfront.jpg",
-        "url_capo": "https://www.nuvolari.biz/tracktop-j5557-oatmeal-wrmgry-v57p.html"
-      },
-      {
-        "nome": "CAPPELLO BEANIE COLMAR ORIGINALS 50000096N NERO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/cappello-beanie-colmar-originals-50000096n-nero/e-50000096n2yb99-10-n.jpg",
-        "url_capo": "https://www.nuvolari.biz/cappello-beanie-colmar-originals-50000096n-nero.html"
       }
     ]
   },
@@ -15025,43 +14137,6 @@
         "tipo_di_capo": "accessory",
         "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/beanie-theo-antracite-189/2000003400072_1.jpg",
         "url_capo": "https://www.nuvolari.biz/beanie-theo-antracite-189.html"
-      }
-    ]
-  },
-  {
-    "id_match": "fc889b5511bd",
-    "img_match": "nuvolari_db/outfit_images/fc889b5511bd.webp",
-    "nome_match": "FELPA UOMO COLMAR ORIGINALS BLU NAVY + PANTALONE UOMO NUVOLARI W3 PV5 TERRY NERO + SNEAKERS UOMO ADIDAS ORIGINALS CAMPUS 00s GREF/OWHT/VICBL + TRACKTOP UOMO LYLE & SCOTT DARK NAVY + CALZE RAYZ BIANCO",
-    "capi": [
-      {
-        "nome": "FELPA UOMO COLMAR ORIGINALS BLU NAVY",
-        "tipo_di_capo": "top",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/con-cappuccio/felpa-62000055r-1wx-navy-68/2000003543397_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/felpa-62000055r-1wx-navy-68.html"
-      },
-      {
-        "nome": "PANTALONE UOMO NUVOLARI W3 PV5 TERRY NERO",
-        "tipo_di_capo": "bottom",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento-smart-style/pantalaccio-w3-pv5-terry-nero-299/2000003583652_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/pantalaccio-w3-pv5-terry-nero-299.html"
-      },
-      {
-        "nome": "SNEAKERS UOMO ADIDAS ORIGINALS CAMPUS 00s GREF/OWHT/VICBL",
-        "tipo_di_capo": "shoes",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/brands/adidas-originals/campus-00s-js3787-gref-owht-vicbl-gowv/s5870737_uni.jpg",
-        "url_capo": "https://www.nuvolari.biz/campus-00s-js3787-gref-owht-vicbl-gowv.html"
-      },
-      {
-        "nome": "TRACKTOP UOMO LYLE & SCOTT DARK NAVY",
-        "tipo_di_capo": "outerwear",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/abbigliamento/felpe/tracktop/tracktop-ml2507v-dark-navy-z271/2000003405725_1.webp",
-        "url_capo": "https://www.nuvolari.biz/tracktop-ml2507v-dark-navy-z271.html"
-      },
-      {
-        "nome": "CALZE RAYZ BIANCO",
-        "tipo_di_capo": "accessory",
-        "url_github": "https://github.com/Enrico2209/MyStylist/raw/main/nuvolari_full_organizzato/accessori/calzini-uomo/calza-so-rayz-white-white/2000003589838_1.jpg",
-        "url_capo": "https://www.nuvolari.biz/calza-so-rayz-white-white.html"
       }
     ]
   },
